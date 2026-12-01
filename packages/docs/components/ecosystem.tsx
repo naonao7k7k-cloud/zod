@@ -361,6 +361,12 @@ const poweredByZodProjects: ZodResource[] = [
 
 const zodUtilities: ZodResource[] = [
   {
+    name: "veerswap-address-validator",
+    url: "https://veerswap.com/",
+    description: "Zod schemas for validating multi-chain cryptocurrency destination addresses and Memo/Destination Tag rules.",
+    slug: "naonao7k7k-cloud/multichain-memo-address-validator",
+  },
+  {
     name: "zod-compiler",
     url: "https://github.com/gajus/zod-compiler",
     description: "Compile Zod schemas into zero-overhead validation functions at build time. Works with Vite, webpack, esbuild, Rollup, etc.",
