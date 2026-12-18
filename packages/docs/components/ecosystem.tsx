@@ -432,6 +432,14 @@ const zodUtilities: ZodResource[] = [
     description: "Zod schemas for Indian identifiers (GSTIN, PAN, IFSC, UPI, Aadhaar, PIN) with GSTIN and Aadhaar checksum validation.",
     slug: "Krrishkumar125/zod-india",
   },
+  
+  {
+    name: "zod-veerswap-address-validator",
+    url: "https://github.com/naonao7k7k-cloud/zod-veerswap-address-validator",
+    description: "Zod 4 schemas and refinements for multi-chain cryptocurrency address and memo/destination-tag validation.",
+    slug: "naonao7k7k-cloud/zod-veerswap-address-validator",
+  },
+
 ];
 
 export {
